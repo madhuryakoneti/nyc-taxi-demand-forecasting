@@ -1,0 +1,4 @@
+# The image only needs requirements.txt; the repo is mounted at runtime.
+# Without this, Docker would copy data/ (700+ MB) and .venv into every build.
+*
+!requirements.txt
