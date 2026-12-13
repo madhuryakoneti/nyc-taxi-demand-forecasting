@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Raw data registered by scripts/build_warehouse.py
+    tables:
+      - name: yellow_trips
+        description: >
+          View over the Hive-partitioned TLC yellow-taxi Parquet files.
+          year/month come from the folder names (month is text, e.g. '03').
+      - name: taxi_zone_lookup
+        description: The 265 TLC taxi zones (264 = Unknown, 265 = Outside of NYC).

@@ -27,6 +27,8 @@ airflow/logs/
 # MLflow
 mlruns/
 
-
 # Keep benchmark results (small, part of the write-up)
 !docs/**/*.csv
+
+# dbt logs if run from repo root
+logs/

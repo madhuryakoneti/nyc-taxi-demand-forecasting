@@ -1,0 +1,30 @@
+name: nyc_taxi
+version: "1.0.0"
+config-version: 2
+profile: nyc_taxi
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  # Range of the hourly demand grid. Extend when you ingest more months.
+  start_hour: "2024-01-01 00:00:00"
+  end_hour: "2024-12-31 23:00:00"
+  # Cleaning thresholds (documented in the README)
+  max_trip_miles: 100
+  max_trip_minutes: 180
+
+models:
+  nyc_taxi:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts

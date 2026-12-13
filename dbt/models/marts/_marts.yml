@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: dim_zones
+    description: TLC taxi zones.
+    columns:
+      - name: location_id
+        data_tests: [unique, not_null]
+
+  - name: fct_trips
+    description: Trips that pass every cleaning rule, sorted by pickup time.
+    columns:
+      - name: pickup_at
+        data_tests: [not_null]
+      - name: pickup_hour
+        data_tests: [not_null]
+      - name: pu_location_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_zones')
+                field: location_id
+
+  - name: fct_hourly_zone_demand
+    description: One row per hour and zone (1-263), zero-filled. The forecasting target is `trips`.
+    columns:
+      - name: pickup_hour
+        data_tests: [not_null]
+      - name: pu_location_id
+        data_tests: [not_null]
+      - name: trips
+        data_tests: [not_null]
+
+  - name: data_quality_summary
+    description: Rows flagged by each cleaning rule, as a share of raw rows.

@@ -1,0 +1,10 @@
+# Connection settings for dbt. No secrets here: DuckDB is a local file.
+# Paths are relative to the repo root (scripts/run_dbt.py runs dbt from there).
+nyc_taxi:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: warehouse/nyc_taxi.duckdb
+      schema: main
+      threads: 4
