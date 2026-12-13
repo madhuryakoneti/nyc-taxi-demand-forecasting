@@ -1,0 +1,28 @@
+# Secrets
+.env
+credentials/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data and local warehouse (re-created by the pipeline, too big for git)
+data/
+warehouse/*.duckdb
+warehouse/*.duckdb.wal
+*.parquet
+*.csv
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# Airflow
+airflow/logs/
+
+# MLflow
+mlruns/
