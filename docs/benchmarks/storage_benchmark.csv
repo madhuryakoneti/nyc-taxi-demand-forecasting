@@ -1,0 +1,7 @@
+query,layout,median_ms,result_rows
+one_month,partitioned,60.3,259
+one_month,single_file,74.4,259
+one_month,duckdb_table,17.4,259
+full_year,partitioned,622.8,8783
+full_year,single_file,465.2,8783
+full_year,duckdb_table,251.6,8783
