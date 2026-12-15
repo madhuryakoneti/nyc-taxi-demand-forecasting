@@ -1,4 +1,7 @@
 model,split,mae,rmse,wape_pct,bias_pct,rows,excluded_rows,notes,logged_at
+lgbm_v2_holiday,valid,13.6702,23.564,14.6662,0.5377,73150.0,50.0,LightGBM with 17 features,2026-12-16T02:41:24
+lgbm_v3_weather,valid,13.8389,23.8676,14.8472,0.4684,73150.0,50.0,LightGBM with 21 features,2026-12-16T02:42:41
+lgbm_v1_base,valid,13.952,24.6699,14.9685,1.2086,73150.0,50.0,LightGBM with 12 features,2026-12-16T02:38:44
 4-Week Average,valid,16.111,29.5244,17.2848,1.5867,73150.0,50.0,Baseline forecasting model; evaluated on October-November 2024.,2026-12-15T06:46:14
 Lag 168 (Last Week),valid,19.5639,35.6836,20.9893,2.2708,73150.0,50.0,Baseline forecasting model; evaluated on October-November 2024.,2026-12-15T06:46:14
 Lag 24 (Yesterday),valid,25.3262,47.5868,27.1715,0.0644,73150.0,50.0,Baseline forecasting model; evaluated on October-November 2024.,2026-12-15T06:46:14

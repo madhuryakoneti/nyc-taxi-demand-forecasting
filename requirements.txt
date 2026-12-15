@@ -7,3 +7,4 @@ dbt-duckdb>=1.9
 ipykernel>=6.29
 matplotlib>=3.8
 holidays>=0.50
+lightgbm>=4.3
