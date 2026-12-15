@@ -1,0 +1,69 @@
+{
+  "model_file": "models/lgbm_v2_final.txt",
+  "features": [
+    "pu_location_id",
+    "hour",
+    "dow",
+    "is_weekend",
+    "lag_24",
+    "lag_48",
+    "lag_168",
+    "lag_336",
+    "lag_504",
+    "lag_672",
+    "avg_4w",
+    "prev_day_trips",
+    "is_holiday",
+    "is_day_before_holiday",
+    "is_day_after_holiday",
+    "lag_24_from_holiday",
+    "lag_168_from_holiday"
+  ],
+  "feature_sets": [
+    "base",
+    "holiday"
+  ],
+  "params": {
+    "objective": "poisson",
+    "metric": "l1",
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_data_in_leaf": 50,
+    "feature_fraction": 0.9,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "seed": 42,
+    "verbose": -1
+  },
+  "num_trees": 2857,
+  "best_iteration_on_valid": 2337,
+  "trained_on": [
+    "2024-01-01 00:00",
+    "2024-11-30 23:00"
+  ],
+  "top_n_zones": 50,
+  "valid_metrics_before_refit": {
+    "mae": 13.6702,
+    "rmse": 23.564,
+    "wape_pct": 14.6662,
+    "bias_pct": 0.5377,
+    "rows": 73150.0,
+    "excluded_rows": 50.0
+  },
+  "test_metrics": {
+    "mae": 17.0631,
+    "rmse": 30.6032,
+    "wape_pct": 18.9479,
+    "bias_pct": 1.8269,
+    "rows": 37200.0,
+    "excluded_rows": 0.0
+  },
+  "test_metrics_baseline_avg4w": {
+    "mae": 24.605,
+    "rmse": 44.5289,
+    "wape_pct": 27.3228,
+    "bias_pct": 4.1427,
+    "rows": 37200.0,
+    "excluded_rows": 0.0
+  }
+}

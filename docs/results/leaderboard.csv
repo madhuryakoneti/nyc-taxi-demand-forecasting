@@ -1,4 +1,6 @@
 model,split,mae,rmse,wape_pct,bias_pct,rows,excluded_rows,notes,logged_at
+lgbm_v2_final,test,17.0631,30.6032,18.9479,1.8269,37200.0,0.0,"refit on Jan-Nov, 2857 trees, features: base+holiday",2026-12-16T03:06:41
+baseline_avg4w,test,24.605,44.5289,27.3228,4.1427,37200.0,0.0,4-week average baseline on test,2026-12-16T03:06:41
 lgbm_v2_holiday,valid,13.6702,23.564,14.6662,0.5377,73150.0,50.0,LightGBM with 17 features,2026-12-16T02:41:24
 lgbm_v3_weather,valid,13.8389,23.8676,14.8472,0.4684,73150.0,50.0,LightGBM with 21 features,2026-12-16T02:42:41
 lgbm_v1_base,valid,13.952,24.6699,14.9685,1.2086,73150.0,50.0,LightGBM with 12 features,2026-12-16T02:38:44

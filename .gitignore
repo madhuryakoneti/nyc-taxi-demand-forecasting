@@ -32,3 +32,7 @@ mlruns/
 
 # dbt logs if run from repo root
 logs/
+
+# MLflow tracking DB and trained model binaries (re-created by modeling/train_final.py)
+mlflow.db
+models/*.txt
