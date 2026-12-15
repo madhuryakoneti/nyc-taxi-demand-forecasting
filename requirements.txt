@@ -4,3 +4,6 @@ pyarrow>=15.0
 requests>=2.31
 python-dotenv>=1.0
 dbt-duckdb>=1.9
+ipykernel>=6.29
+matplotlib>=3.8
+holidays>=0.50
